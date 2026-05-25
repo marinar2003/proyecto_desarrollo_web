@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - House of the Dragon</title>
+    <link rel="stylesheet" href="styleFormulario.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">← Volver al Inicio</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor-registro">
+        <section class="tarjeta-registro">
+            <header class="encabezado-formulario">
+                <h1>Únete a la Gran Guerra</h1>
+                <p>Elige tu bando y jura lealtad a la corona</p>
+            </header>
+
+             <!-- Formulario -->
+            <form action="#">
+                <div class="grupo-input">
+                    <label for="nombre">Nombre o Título</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Ser Criston Cole" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="email">Correo del Cuervo</label>
+                    <input type="email" id="email" name="email" placeholder="valyria@ejemplo.com" required>
+                </div>
+
+                <div class="grupo-input">
+                    <label for="faccion">Facción</label>
+                    <select id="faccion" name="faccion" required>
+                        <option value="" disabled selected>Selecciona tu bando...</option>
+                        <option value="negros">Los Negros (Rhaenyra)</option>
+                        <option value="verdes">Los Verdes (Aegon II)</option>
+                    </select>
+                </div>
+
+                <div class="grupo-checkbox">
+                    <input type="checkbox" id="terminos" required>
+                    <label for="terminos">Juro que mi dragón no es un esclavo</label>
+                </div>
+                
+                <!-- <input type="submit" value="Juramentar">-->
+                <button type="submit" class="btn-registro">Juramentar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Marina Revol - Córdoba, Argentina</p>
+        <p>Tienes preguntas o alguna sugerencia, escribenos.. <a href="mailto:housedragons@ejemplo.com" class="email">housedragons@ejemplo.com</a></p>
+
+        <p>&copy; 2026 Danza de Dragones S.A.</p>
+    </footer>
+
+</body>
+</html>

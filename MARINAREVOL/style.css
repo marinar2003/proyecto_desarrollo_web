@@ -1,0 +1,231 @@
+body {
+        background-color: black;
+        color: whitesmoke;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+/* PORTADA */
+header {
+        position: relative;
+        width: 100%;
+        height: 450px; /* Altura controlada de la portada */
+        overflow: hidden;
+        border-bottom: 4px solid #d4af37;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+header img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Ajusta la imagen sin deformarla */
+        z-index: 1; /* Pone la imagen por detras del texto */
+        filter: brightness(40%); /* Oscurece la imagen para leer el texto */
+    }
+
+.texto-portada {
+        position: relative;
+        z-index: 2; /* Pone el texto por encima de la imagen */
+        text-align: center;
+        padding: 20px;
+    }
+
+.texto-portada h1 {
+        font-size: 4rem; /* Unidades relativas (rem) para que la tipografía sea flexible y se adapte a la configuración del navegador */
+        margin: 0;
+        color: #b22222; /* Rojo fuego oscuro */
+        text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.8);
+        text-transform: uppercase;
+        letter-spacing: 5px;
+    }
+
+.texto-portada h3 {
+        font-size: 1.5rem;
+        color: #d4af37; /* Dorado */
+        font-style: italic;
+        text-shadow: 2px 2px 5px black;
+    }
+
+/* NAVEGACIÓN */
+nav {
+        background-color: #1a1a1a;
+        border-bottom: 2px solid #d4af37;
+        padding: 15px 0;
+        position: sticky; /* Se queda pegada arriba al bajar */
+        top: 0;
+        z-index: 100;
+    }
+
+nav ul {
+        display: flex;
+        align-items: center; /* Centra verticalmente logo y texto */ 
+        justify-content: center;
+        gap: 30px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+nav ul li {
+        transition: transform 0.3s ease;
+    }
+
+nav a {
+        display: inline-block; /* Se cambia a inline-block para permita aplicar efectos de transformación (movimiento). */
+        color: #d4af37;
+        text-decoration: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        padding: 10px 25px;
+        border: 1px solid transparent;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+    }
+
+/* Efecto de levante en el menú */
+nav ul li:hover {
+        transform: translateY(-5px);
+    }
+
+nav a:hover {
+        color: #b22222; /* Rojo fuego oscuro */
+        background-color: #252525;
+        /*border: 1px solid #b22222;¨*/
+        box-shadow: 0 5px 15px rgba(178, 34, 34, 0.5);
+    }
+
+/* Ajuste para la imagen dentro del nav */
+.nav-logo {
+        height: 40px; /* Obligamos a la imagen a tener una altura fija pequeña */
+        width: auto; /* El ancho se calcula solo para no deformarla */
+        display: inline-block; 
+        transition: transform 0.3s ease; /* Para que también tenga efecto al pasar el mouse */
+        opacity: 0.7; /* 70% de visibilidad, se verá un poco el fondo de atrás */
+        transition: opacity 0.3s;
+    }
+
+.nav-logo:hover {
+        opacity: 1; /* Al pasar el mouse, se ve totalmente nítida */
+    }
+
+/* CONTENIDO PRINCIPAL (CAJAS)  */
+main {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap; /* Las cajas bajan si no hay espacio */
+        padding: 40px 20px;
+        gap: 25px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+/* Imágen que está dentro de cada seccion del main */
+main img {
+        width: 100%;  /* la imagen ocupa el ancho de la caja */
+        max-width: 100%; /* Asegura que nunca sea más grande que su contenedor */
+        height: auto;  /* Mantiene la proporción para que no se vea estirada */
+        display: block; /* Quita espacios extra abajo de la imagen */
+        margin: 15px 0; /* Le da un poco de aire arriba y abajo del texto */
+        border-radius: 8px; /* Esquinas redondeadas como las cajas */
+        border: 1px solid #d4af37; /* Borde dorado fino */
+    }
+
+section{
+        background-color: #111;
+        flex: 1;
+        min-width: 280px;
+        max-width: 350px;
+        padding: 25px;
+        border-radius: 12px;
+        border: 1px solid #d4af37;
+        box-shadow: 0 4px 20px rgba(178, 34, 34, 0.2);
+        transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+/*Efecto de levante en las secciones */
+section:hover{
+        transform: translateY(-10px);
+        border-color: #b22222; /* Rojo fuego oscuro */
+    }
+
+h2 {
+        color: #d4af37;
+        font-size: 1.5rem;
+        text-align: center;
+        border-bottom: 1px solid #b22222;
+        padding-bottom: 15px;
+        margin-top: 0;
+    }
+
+/* Estilo para el bando de los Rojos (Rojo y Negro) */
+.titulo-rojos {
+        color: #b22222; /* Rojo */
+        border-left: 4px solid #b22222;
+        padding-left: 10px;
+    }
+
+/* Estilo para el bando de los Verdes (Verde Esmeralda) */
+.titulo-verdes {
+        color: #2e7d32; /* Verde */
+        border-left: 4px solid #2e7d32;
+        padding-left: 10px;
+    }
+
+p {
+    line-height: 1.6; /*Define el espacio entre las líneas de texto*/
+    color: #ccc;
+    }
+
+ul {
+    padding-left: 20px;
+    }
+
+li {
+    margin-bottom: 10px;
+    }
+
+aside {
+    text-align: center; 
+    margin: 40px auto; /* Separa la cita de las secciones de arriba y abajo */
+    padding: 20px;
+    max-width: 80%; /* Para que no ocupe todo el ancho y se vea como un bloque de cita */
+    border-top: 1px solid #d4af37; /* Línea dorada arriba */
+    border-bottom: 1px solid #d4af37; /* Línea dorada abajo */
+}
+
+aside p i {
+    color: #d4af37; /* El texto en dorado */
+    font-size: 1.2rem;
+    line-height: 1.6;
+    display: block; /* Para que se comporte como bloque y respete los márgenes */
+}
+
+/* PIE DE PÁGINA */
+footer {
+        text-align: center;
+        padding: 30px;
+        background-color: #1a1a1a;
+        color: #666;
+        border-top: 2px solid #333;
+        margin-top: 40px;
+    }
+
+.email{
+        display: inline-block; /* Permite que el elemento se mueva */
+        text-decoration: none;
+        color: #b22222; 
+        font-weight: bold;
+        transition: transform 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+.email:hover{
+        transform: translateY(-1px);
+        color: #d4af37; /* Cambia a dorado al subir */
+        text-shadow: 0 5px 15px rgba(178, 34, 34, 0.5); /* Sombra para dar profundidad */
+    }
